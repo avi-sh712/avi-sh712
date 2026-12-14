@@ -1,12 +1,14 @@
-<img src="./assets/avi-sharma.png" width="100%" alt="Avi Sharma, illustrated against a sunset over the mountains and a palm-lined waterfront">
+<img src="./assets/avi-sharma.png" width="100%" alt="Avi Sharma aboard a pirate ship with Luffy and Zoro from One Piece">
 
-I’m Avi, a computer science student and **3× AWS Certified** developer. I build Python backends and AI agents for cloud infrastructure and customer support teams.
+## ⚓ Captain’s log
 
-I’m interested in how much control to give an agent. My [Salesforce helper](https://github.com/avi-sh712/Salesforce-helper-agent) can look up a record on its own. Before changing one, it shows the proposed edit and asks for approval. Then it reads the record back to verify the change.
+I’m Avi, a computer science student and **3× AWS Certified** developer. I build Python backends and AI agents for AWS and Salesforce.
 
-## AWS certifications
+What would I trust an agent to do while I’m away from the helm? My [Salesforce helper](https://github.com/avi-sh712/Salesforce-helper-agent) can look up records on its own. To change one, it shows me the proposed edit, waits for approval, then reads the record back to verify the result.
 
-<img align="right" width="16%" src="./assets/three-aws-certs.png" alt="3× AWS Certified">
+## 🧭 AWS certifications
+
+<img align="right" width="16%" src="./assets/three-aws-certs.png" alt="3× AWS Certified on a straw-hat ship’s wheel">
 
 - **AWS Certified Solutions Architect – Associate**<br>
   `SAA-C03` · June 2026
@@ -15,9 +17,7 @@ I’m interested in how much control to give an agent. My [Salesforce helper](ht
 - **AWS Certified Cloud Practitioner**<br>
   `CLF-C02` · November 2025
 
-<br clear="right">
-
-## Tech stack
+## 🧰 Tech stack
 
 <p>
   <img src="./assets/stack/aws.png" height="34" alt="AWS">
@@ -32,33 +32,33 @@ I’m interested in how much control to give an agent. My [Salesforce helper](ht
   <img src="./assets/stack/mysql.png" height="34" alt="MySQL">
 </p>
 
-## Selected projects
+## 🏴‍☠️ Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/avi-sh712/AWS-Guardian"><img src="./assets/guardian.png" width="100%" alt="AWS Guardian repository"></a>
-<p>Checks AWS resources for risky settings and asks for approval before applying a fix.</p>
+<a href="https://github.com/avi-sh712/AWS-Guardian"><img src="./assets/guardian.png" width="100%" alt="AWS Guardian with Zoro"></a>
+<p>Flags risky AWS settings, such as public S3 buckets, and asks before applying a fix.</p>
 <code>LangGraph</code> <code>MCP</code> <code>AWS</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/avi-sh712/RefFlow"><img src="./assets/refflow.png" width="100%" alt="RefFlow repository"></a>
-<p>Runs Python tasks in dependency order and shows which steps succeeded, failed, or had to wait.</p>
+<a href="https://github.com/avi-sh712/RefFlow"><img src="./assets/refflow.png" width="100%" alt="RefFlow with Gear 5 Luffy"></a>
+<p>Runs Python tasks in dependency order and lets you inspect the outcome of each step.</p>
 <code>Python</code> <code>DAGs</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/avi-sh712/TFCRM"><img src="./assets/tfcrm.png" width="100%" alt="TFCRM repository"></a>
-<p>Shows customer teams why an account might churn and drafts outreach for a person to review.</p>
+<a href="https://github.com/avi-sh712/TFCRM"><img src="./assets/tfcrm.png" width="100%" alt="TFCRM with a Den Den Mushi"></a>
+<p>Helps customer success teams spot accounts at risk of leaving and review draft outreach.</p>
 <code>Python</code> <code>CRM</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/avi-sh712/SoundSwipe"><img src="./assets/soundswipe.png" width="100%" alt="SoundSwipe repository"></a>
-<p>Helps sound designers discover Foley clips by recommending effects similar to the ones they liked.</p>
+<a href="https://github.com/avi-sh712/SoundSwipe"><img src="./assets/soundswipe.png" width="100%" alt="SoundSwipe with Brook"></a>
+<p>Recommends Foley clips to sound designers based on the effects they’ve liked.</p>
 <code>FastAPI</code> <code>scikit-learn</code> <code>S3</code>
 </td>
 </tr>
 </table>
 
-[Browse all repositories](https://github.com/avi-sh712?tab=repositories)
+[Explore all repositories](https://github.com/avi-sh712?tab=repositories)
