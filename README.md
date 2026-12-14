@@ -1,8 +1,36 @@
 <img src="./assets/avi-sharma.png" width="100%" alt="Avi Sharma, illustrated against a sunset over the mountains and a palm-lined waterfront">
 
-I build **Python backends and AI agents**. I’m especially interested in how agents decide when to act and when to ask for approval.
+I’m Avi, a computer science student and **3× AWS Certified** developer. I build Python backends and AI agents for cloud infrastructure and customer support teams.
 
-In my [Salesforce helper](https://github.com/avi-sh712/Salesforce-helper-agent), the agent can look up a record right away. To change one, it has to show you the proposed edit, wait for approval, then read the record back to verify the result.
+I’m interested in how much control to give an agent. My [Salesforce helper](https://github.com/avi-sh712/Salesforce-helper-agent) can look up a record on its own. Before changing one, it shows the proposed edit and asks for approval. Then it reads the record back to verify the change.
+
+## AWS certifications
+
+<img align="right" width="16%" src="./assets/three-aws-certs.png" alt="3× AWS Certified">
+
+- **AWS Certified Solutions Architect – Associate**<br>
+  `SAA-C03` · June 2026
+- **AWS Certified AI Practitioner**<br>
+  `AIF-C01` · February 2026
+- **AWS Certified Cloud Practitioner**<br>
+  `CLF-C02` · November 2025
+
+<br clear="right">
+
+## Tech stack
+
+<p>
+  <img src="./assets/stack/aws.png" height="34" alt="AWS">
+  <img src="./assets/stack/docker.png" height="34" alt="Docker">
+  <img src="./assets/stack/salesforce.png" height="34" alt="Salesforce">
+  <img src="./assets/stack/python.png" height="34" alt="Python">
+  <img src="./assets/stack/java.png" height="34" alt="Java">
+  <img src="./assets/stack/agentic-ai.png" height="34" alt="Agentic AI">
+  <img src="./assets/stack/langgraph.png" height="34" alt="LangGraph">
+  <img src="./assets/stack/crewai.png" height="34" alt="CrewAI">
+  <img src="./assets/stack/postgresql.png" height="34" alt="PostgreSQL">
+  <img src="./assets/stack/mysql.png" height="34" alt="MySQL">
+</p>
 
 ## Selected projects
 
